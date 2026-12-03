@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.1] - 2026-12-03
+
+### Bug Fixes
+
+- **deps:** Update symfony/filesystem for CVE-2026-135803 (#23)
+
+### CI/CD
+
+- Auto-merge dependabot github-actions minor/patch (#19)
+- Sync dependabot-auto-merge with the approved template (#22)
+
+### Dependencies
+
+- **deps:** Bump stefanzweifel/git-auto-commit-action (#18)
+
+### Miscellaneous Tasks
+
+- **deps-dev:** Bump laravel/pint
+- **deps-dev:** Bump laravel/pint (#20)
+- **deps-dev:** Bump laravel/pint
+
 ## [1.1.0] - 2026-11-04
 
 ### CI/CD
