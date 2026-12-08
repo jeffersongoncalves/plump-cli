@@ -6,6 +6,9 @@
 
 # plump-cli
 
+> [!WARNING]
+> **Abandoned.** plump-cli is replaced by **[plump-rust](https://github.com/jeffersongoncalves/plump-rust)**: the same `plump` command as one native binary, no PHP needed. Install it with `scoop bucket add plump-rust https://github.com/jeffersongoncalves/plump-rust` then `scoop install plump-rust`, `winget install JeffersonGoncalves.PlumpRust`, `cargo install plump-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/plump-rust/releases). Run `composer global remove jeffersongoncalves/plump-cli` first so the two `plump` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 A small CLI to query [Plumb](https://plumbphp.dev) — mechanically-scored Security, Maintenance,

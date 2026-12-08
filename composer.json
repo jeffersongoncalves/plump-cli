@@ -5,6 +5,7 @@
     "homepage": "https://github.com/jeffersongoncalves/plump-cli",
     "type": "project",
     "license": "MIT",
+    "abandoned": true,
     "authors": [
         {
             "name": "Jefferson Goncalves",
